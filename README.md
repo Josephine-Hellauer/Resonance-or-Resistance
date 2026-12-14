@@ -5,7 +5,7 @@ Senior Honours Research Project · University of St Andrews · 2026
 
 **Highly Commended for the Duncan Prize (2026)** — University of St Andrews
 
-*Recognised by the School of Mathematics & Statistics assessors for an outstanding Senior Honours research project. The Duncan Prize recognises the best written project in Mathematics or Statistics.*
+*Recognised by the School of Mathematics & Statistics for an excellent Senior Honours research project. The Duncan Prize recognises the best written project in Mathematics or Statistics.*
 
 *The full honours report is available upon request.*
 
@@ -85,7 +85,7 @@ The wider study also investigated adaptive dual contagion and interacting networ
 | `A` | Fraction of information redistributed upon threshold activation |
 | `f` | Number/frequency of adaptive rewiring updates in Phase I.D |
 | `TH` (ω in report and figures) | Edge-use threshold controlling rewiring in Phase I.D |
-| `B` | Sensitivity of the probabilistic activation mechanism in Phase II.S |
+| `B` | Exponent of the probabilistic activation rule in Phase II.S (smaller B means stronger FOMO-driven activation) |
 | `s_min` | Lower avalanche-size threshold used for tail estimation |
 
 ### Key measured observables
